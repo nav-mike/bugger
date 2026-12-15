@@ -57,4 +57,5 @@ Guidance for AI coding agents working in this repository.
   - Do not merge a branch to `main` or `develop`. Create a PR to merge to `develop`. Create a PR with release tag to merge to `main`.
   - Always update branch (`main`, `develop`) before start feature.
   - When you have a big feature, split it to small atomic commits.
+  - When you think we're ready, create a release PR to `main`. Think about before any new task.
   
