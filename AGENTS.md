@@ -40,3 +40,5 @@ Guidance for AI coding agents working in this repository.
   - Avoid committing directly to `main` outside of release or hotfix merges; keep commits small, focused, and clearly described.
   - Before merge branch or create a PR run linter and tests.
   - You should have a test coverage more than 90%.
+  - Always ask a human about review before make a commit.
+  - Do not merge a branch to `main` or `develop`. Create a PR to merge to `develop`. Create a PR with release tag to merge to `main`.
