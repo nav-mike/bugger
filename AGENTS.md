@@ -38,3 +38,5 @@ Guidance for AI coding agents working in this repository.
   - `release/<version>`: branch from `develop` for release prep; merge into `master` (tag the release) and back into `develop`.
   - `hotfix/<name>`: branch from `master` for urgent fixes; merge into `master` (tag the release) and back into `develop`.
   - Avoid committing directly to `master` outside of release or hotfix merges; keep commits small, focused, and clearly described.
+  - Before merge branch or create a PR run linter and tests.
+  - You should have a test coverage more than 90%.
