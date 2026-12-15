@@ -29,3 +29,12 @@ Guidance for AI coding agents working in this repository.
 - Follow the RuboCop rules in `.rubocop.yml` (double-quoted strings, Ruby 4.0 target).
 - Write unit tests with Minitest under `test/` for any new or changed behavior.
 - Keep `README.md` and `AGENTS.md` updated if commands, dependencies, or directory layout change.
+
+## Git Branches and Commits
+
+- Follow **Gitflow** for all branches and commits:
+  - Long-lived branches: `master` (production-ready releases) and `develop` (integration branch for upcoming releases).
+  - `feature/<name>`: branch from `develop` and merge back into `develop`.
+  - `release/<version>`: branch from `develop` for release prep; merge into `master` (tag the release) and back into `develop`.
+  - `hotfix/<name>`: branch from `master` for urgent fixes; merge into `master` (tag the release) and back into `develop`.
+  - Avoid committing directly to `master` outside of release or hotfix merges; keep commits small, focused, and clearly described.
