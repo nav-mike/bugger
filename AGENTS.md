@@ -58,4 +58,6 @@ Guidance for AI coding agents working in this repository.
   - Always update branch (`main`, `develop`) before start feature.
   - When you have a big feature, split it to small atomic commits.
   - When you think we're ready, create a release PR to `main`. Think about before any new task.
+- Sign every commit with a `Co-Authored-By` trailer at the end of the commit message (separated by a blank line):
+  `Co-Authored-By: Antigravity <noreply@google.com>`
   
