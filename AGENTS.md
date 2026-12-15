@@ -33,10 +33,10 @@ Guidance for AI coding agents working in this repository.
 ## Git Branches and Commits
 
 - Follow **Gitflow** for all branches and commits:
-  - Long-lived branches: `master` (production-ready releases) and `develop` (integration branch for upcoming releases).
+  - Long-lived branches: `main` (production-ready releases) and `develop` (integration branch for upcoming releases).
   - `feature/<name>`: branch from `develop` and merge back into `develop`.
-  - `release/<version>`: branch from `develop` for release prep; merge into `master` (tag the release) and back into `develop`.
-  - `hotfix/<name>`: branch from `master` for urgent fixes; merge into `master` (tag the release) and back into `develop`.
-  - Avoid committing directly to `master` outside of release or hotfix merges; keep commits small, focused, and clearly described.
+  - `release/<version>`: branch from `develop` for release prep; merge into `main` (tag the release) and back into `develop`.
+  - `hotfix/<name>`: branch from `main` for urgent fixes; merge into `main` (tag the release) and back into `develop`.
+  - Avoid committing directly to `main` outside of release or hotfix merges; keep commits small, focused, and clearly described.
   - Before merge branch or create a PR run linter and tests.
   - You should have a test coverage more than 90%.
