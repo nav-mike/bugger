@@ -24,6 +24,7 @@ Guidance for AI coding agents working in this repository.
 - `test/` — Minitest test files (`*_test.rb`) and `test_helper.rb`
 - `Gemfile` / `Gemfile.lock` — Bundler dependency definitions
 - `Rakefile` — Defines `test`, `rubocop`, and `default` tasks
+- `.github/workflows/ci.yml` — GitHub Actions CI workflow (tests and RuboCop)
 
 ## Commands
 

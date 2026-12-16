@@ -81,4 +81,5 @@ bundle exec rake
 - `Gemfile` — Ruby dependencies
 - `Rakefile` — Test and lint tasks
 - `.rubocop.yml` — RuboCop configuration
+- `.github/workflows/ci.yml` — GitHub Actions CI workflow (tests and RuboCop)
 - `AGENTS.md` — Guidance for AI coding agents
